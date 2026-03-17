@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Petición 3 - Todas las Partidas</title>
+</head>
+<body>
+<h1>Petición 3</h1>
+
+<h2>Todas las partidas de todos los jugadores:</h2>
+<ul>
+    <li th:each="partida : ${todasLasPartidas}"
+        th:text="${partida.juego + ' - ' + partida.duracionMinutos + ' min - ' + partida.puntuacion + ' pts'}">
+    </li>
+</ul>
+
+<h2>Nombres de los juegos de todas las partidas:</h2>
+<ul>
+    <li th:each="juego : ${nombresJuegos}" th:text="${juego}"></li>
+</ul>
+</body>
+</html>

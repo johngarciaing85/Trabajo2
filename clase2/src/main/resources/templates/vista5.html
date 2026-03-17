@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Petición 5 - Partida Más Larga</title>
+</head>
+<body>
+<h1>Petición 5</h1>
+
+<h2>La partida que ha durado más tiempo:</h2>
+<div th:if="${partidaMasLarga != null}">
+    <ul>
+        <li>Juego: <span th:text="${partidaMasLarga.juego}"></span></li>
+        <li>Duración: <span th:text="${partidaMasLarga.duracionMinutos}"></span> minutos</li>
+        <li>Puntuación: <span th:text="${partidaMasLarga.puntuacion}"></span> pts</li>
+    </ul>
+</div>
+<div th:if="${partidaMasLarga == null}">
+    <p>No hay partidas registradas.</p>
+</div>
+</body>
+</html>

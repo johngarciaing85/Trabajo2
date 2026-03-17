@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Petición 4 - Búsquedas con anyMatch y noneMatch</title>
+</head>
+<body>
+<h1>Petición 4</h1>
+
+<h2>Consultas con anyMatch() y noneMatch():</h2>
+<ul>
+    <li>¿Hay jugadores que no han jugado ninguna partida? (anyMatch):
+        <span th:text="${sinPartidas}"></span>
+    </li>
+    <li>¿Hay jugadores que han jugado más de una partida? (anyMatch):
+        <span th:text="${masDeUnaPartida}"></span>
+    </li>
+    <li>¿Ningún jugador ha jugado más de tres partidas? (noneMatch):
+        <span th:text="${masDeTresPartidas}"></span>
+    </li>
+</ul>
+</body>
+</html>

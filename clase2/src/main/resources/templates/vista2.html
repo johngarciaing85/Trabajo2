@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Petición 2 - Estadísticas de Puntuaciones</title>
+</head>
+<body>
+<h1>Petición 2</h1>
+<h2>Estadísticas de puntuaciones de todas las partidas:</h2>
+<ul>
+    <li>Conteo: <span th:text="${conteo}"></span></li>
+    <li>Suma total: <span th:text="${sumatotal}"></span></li>
+    <li>Promedio: <span th:text="${promedio}"></span></li>
+    <li>Mínimo: <span th:text="${min}"></span></li>
+    <li>Máximo: <span th:text="${max}"></span></li>
+</ul>
+</body>
+</html>
